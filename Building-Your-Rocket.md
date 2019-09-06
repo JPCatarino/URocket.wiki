@@ -31,10 +31,13 @@ We know you're a bold one Rocketeer, nevertheless it would be bad for our missio
 **WARNING**
 The parachute is a safety mechanism for the rocket, but it takes a lot of cutting to get it done. Now is a good time to contact your mission supervisor.
 
-1. Start by cutting your plastic bag in a big circular shape
-2. Cut a smaller circle inside the bigger one
-3. Cut small rectangles of tape, and place them around the outer rim of the parachute, at equal distance from one another
+1. Start by cutting your plastic bag in a big circular shape.
+2. Cut a smaller circle inside the bigger one.
+3. Cut small rectangles of tape, and place them around the outer rim of the parachute, at equal distance from one another.
 4. Make a hole on the center of each slice of tape, and put a place of string on each one.
+&nbsp;<img src="https://i.imgur.com/2IQXgtK.jpg" width="500">
 5. Tie the end of all string pieces together and your parachute will be ready.
+
+[Check this video ](https://youtu.be/HNhWNCa86GE) to see how your parachute should behave. You don't have to get it right on your first attempt, don't be hard on yourself!
 
 # The Launcher
