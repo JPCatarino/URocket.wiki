@@ -1,7 +1,7 @@
 # Before you Start
 There's no mandatory blueprints you have to follow to use URocket. Use your imagination, go wild*.
 
-However, beginner rocket enthusiasts can follow the instructions described ahead to make their first rocket and refining their rocket-making skills. **We expect great things from you! **
+However, beginner rocket enthusiasts can follow the instructions described ahead to make their first rocket and refining their rocket-making skills. **We expect great things from you!**
 
 &nbsp;<img src="https://i.imgur.com/grAqoMk.png" width="450">
 
