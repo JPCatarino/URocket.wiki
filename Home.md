@@ -1,4 +1,4 @@
-Welcome to the URocket Rocketeer Handbook (Wiki Edition)!
+Welcome to the uRocketeer Handbook (Wiki Edition)!
 
 Here you'll find all the resources you need to make your rockets reach new heights.
 
