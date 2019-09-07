@@ -70,3 +70,8 @@ You can't launch a rocket without a steady base. It will hold it while you incre
 
 **WARNING**
 Younger uRocketeers might want to leave the construction of this piece to a responsible supervisor.
+
+***
+
+Once you're done building your rocket, it's time to turn it up a notch and equip it with the URocket Electronic Payload, and give it the ability to communicate with the URocket Mobile App. To learn how to this, go ahead into the next chapter:
+[Electrifying Your Rocket](https://github.com/JPCatarino/URocket/wiki/Electrifying-Your-Rocket) 
