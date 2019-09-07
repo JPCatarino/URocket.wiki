@@ -63,6 +63,10 @@ The parachute is a safety mechanism for the rocket, but it takes a lot of cuttin
 
 5. Tie the end of all string pieces together and your parachute will be ready.
 
-[Check this video ](https://youtu.be/HNhWNCa86GE) to see how your parachute should behave. You don't have to get it right on your first attempt, don't be hard on yourself!
+[Check this video](https://youtu.be/HNhWNCa86GE) to see how your parachute should behave. You don't have to get it right on your first attempt, don't be hard on yourself!
 
 # The Launcher
+You can't launch a rocket without a steady base. It will hold it while you increase pressure and make sure you're able to launch it at your will. The piece also allows you to control the direction you want to launch your rocket. A good launcher can make all the difference.
+
+**WARNING**
+Younger uRocketeers might want to leave the construction of this piece to a responsible supervisor.
