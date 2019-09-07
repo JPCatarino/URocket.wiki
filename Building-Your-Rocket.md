@@ -24,7 +24,7 @@ To build the URocket example rocket you'll need:
 
 **WARNING**
 
-Young Rocketeers, we're sure you're bold, nevertheless it would be bad for our mission if you got injured while building the rocket. Don't hesitate to ask help from one of your teachers and/or parents when dealing with possibly hazardous cutting tools. 
+Young uRocketeers, we're sure you're bold, nevertheless it would be bad for our mission if you got injured while building the rocket. Don't hesitate to ask help from one of your teachers and/or parents when dealing with possibly hazardous cutting tools. 
 
 ## Body
 
