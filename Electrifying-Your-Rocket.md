@@ -8,6 +8,16 @@ To fully become a uRocketeer, you'll have to equip your rocket with a electronic
 * ESP32 - WiFi and Bluetooth-enable microcontroller
 * Lots of Jumpers 
 
-# Preparing the Brain
-# Setting up the sensors
-# Making the payload
+# Wiring the Payload
+# Preparing the Payload 
+1. Download the [Arduino IDE](https://www.arduino.cc/en/main/software) and verify you have all the following libraries installed:
+* Wire
+* Adafruit_BMP280
+* MPU6050_tockn
+* Circular Buffer 
+* Bluetooth Serial
+2. Check you have your ESP32 Board of your choice selected under **Tools>Board**
+3. Download main.cpp from the URocket repository and send it to the board.
+# Inserting the payload
+
+
