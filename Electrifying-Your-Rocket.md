@@ -10,7 +10,7 @@ To fully become a uRocketeer, you'll have to equip your rocket with a electronic
 
 # Wiring the Payload
 ## Breadboard
-If you're a beginner in electronics, this is the scheme you want to follow. Connect the dots with your jumpers and you'll be done in no time!
+If you're a beginner in electronics, this is the scheme you want to follow. Connect the dots with your jumpers (directly or on a breadboard) and you'll be done in no time!
 ![Breadboard Scheme](https://i.imgur.com/h4g7LV2.png)
 
 ## PCB
@@ -34,5 +34,4 @@ If these schemes are not to your liking and you think you can do better, feel fr
 3. Download main.cpp from the URocket repository and send it to the board.
 
 # Inserting the payload
-
-
+Place the electronic payload safely on the rocket, making sure it can't fall off or get splashed with water.
