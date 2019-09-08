@@ -34,4 +34,4 @@ If these schemes are not to your liking and you think you can do better, feel fr
 3. Download main.cpp from the URocket repository and send it to the board.
 
 # Inserting the payload
-Place the electronic payload safely on the rocket, making sure it can't fall off or get splashed with water.
+Place the electronic payload safely on the rocket payload bay, making sure it's tightly fit, to avoid it moving around too much. 
