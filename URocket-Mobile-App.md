@@ -4,6 +4,8 @@ The app is scheduled to be launched in the Google Play Store somewhere in the ne
 You can test it now by compiling the code available on the repository.
 No plans to port it to iOS.
 
+&nbsp;<img src="https://i.imgur.com/wIyZsdn.png" width="450">
+
 # Getting Started
 1. As you open the app, you'll be greeted with a menu asking for authentication. If you want full access to the application you'll have to register. If you want to check what the community is up to, but without compromising, you may log-in as a Guest. **We don't anyone to feel left-out!**
 
