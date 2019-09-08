@@ -27,6 +27,9 @@ To build the URocket example rocket you'll need:
 Young uRocketeers, we're sure you're bold, nevertheless it would be bad for our mission if you got injured while building the rocket. Don't hesitate to ask help from one of your teachers and/or parents when dealing with possibly hazardous cutting tools. 
 
 ## Body
+1. To start, place the Hose Connector on the nozzle of the bottle. Make sure it holds on tight. This bottle will be your body. The other one will be the payload bay.
+2. Connect the two bottles with tape. Make sure the connection is air-tight and solid. You don't want your rocket to go Challenger on you.
+3. Feel free to expand as much as you want, or decorate your rocket to make it stand out.
 
 ## Parachute
 Now that you've built the body of your rocket (or not, if you're a safety first kind of person), It's time to build a safety mechanism: **The Parachute**.
