@@ -15,6 +15,8 @@ No plans to port it to iOS.
 
 3. Once that's set, you are ready to start logging your flights and show other uRocketeers how high your rockets can fly.
 
+&nbsp;<img src="https://i.imgur.com/wIyZsdn.png" width="450">
+
 
 
 
